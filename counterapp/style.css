@@ -1,0 +1,38 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3eaff;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.container {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #663399;
+}
+
+h2 {
+    font-size: 50px;
+    color: #663399;
+}
+
+button {
+    padding: 12px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #8054b5;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #542b85;
+}
